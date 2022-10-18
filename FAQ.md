@@ -1,7 +1,8 @@
 ### Help, AI Render is not working for me
 
-If you are experiencing a bug, please create an issue on Github and I'll try to help. By far the most important thing you can do is find and share the error log. There are instructions for finding this on the issue page. [Submit a bug report](https://github.com/benrugg/AI-Render/issues/new?assignees=&labels=&template=bug-report.yaml)
+If you are experiencing a bug, please create an issue on Github and I'll try to help. **By far the most important thing you can do is find and share the error log.** There are instructions for finding this on the issue page. [Submit a bug report](https://github.com/benrugg/AI-Render/issues/new?assignees=&labels=&template=bug-report.yaml)
 
+***
 
 ### I'm getting blurred images
 
@@ -10,6 +11,7 @@ Occasionally Stable Diffusion returns blurred images, for two reasons:
 1. It has a filter for NSFW images, and will censor what it thinks isn't safe. Sometimes this is a false positive.
 2. Your initial image and the prompt are far enough apart that the result is just a blur between the start and where Stable Diffusion would have eventually gone. Try increasing `Steps` under `Advanced Options` in the AI Render panel. (And also use a new/random seed).
 
+***
 
 ### AI Render keeps timing out
 
@@ -23,11 +25,13 @@ Here are ways to avoid a timeout:
 
 4. Try again later 😢. Sometimes when a lot of people are using AI Render at the same time, it seems to increase the potential for timeouts.
 
+***
 
 ### Can I use a local installation of Stable Diffusion?
 
 Not yet, but this is in active development!
 
+***
 
 ### I'm getting the same image every time
 
@@ -35,11 +39,13 @@ Not yet, but this is in active development!
 
 2. Use a new (or random) `Seed` under `Advanced Options` in the AI Render panel. The seed is the starting point for the AI generation, and changing it by even 1 gives a completely new start.
 
+***
 
 ### My image is too dark or too light
 
 The Color Management in Blender affects both the initial rendered image and the Stable Diffusion image. Change `Look` to `None` under `Color Management` in the `Render Properties` panel.
 
+***
 
 ### My images are just so stunning, I had a heart attack
 
