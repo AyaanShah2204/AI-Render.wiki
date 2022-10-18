@@ -1,10 +1,10 @@
-### Help, AI Render is not working for me
+### ⚠️ Help, AI Render is not working for me
 
 If you are experiencing a bug, please create an issue on Github and I'll try to help. **By far the most important thing you can do is find and share the error log.** There are instructions for finding this on the issue page. [Submit a bug report](https://github.com/benrugg/AI-Render/issues/new?assignees=&labels=&template=bug-report.yaml).
 
 ***
 
-### I'm getting blurred images
+### ⚠️ I'm getting blurred images
 
 Occasionally Stable Diffusion returns blurred images, for two reasons:
 
@@ -13,7 +13,7 @@ Occasionally Stable Diffusion returns blurred images, for two reasons:
 
 ***
 
-### AI Render keeps timing out
+### ⚠️ AI Render keeps timing out
 
 Here are ways to avoid a timeout:
 
