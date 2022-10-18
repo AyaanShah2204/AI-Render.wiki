@@ -1,10 +1,10 @@
-## Help, AI Render is not working for me
+### Help, AI Render is not working for me
 
 If you are experiencing a bug, please create an issue on Github and I'll try to help. **By far the most important thing you can do is find and share the error log.** There are instructions for finding this on the issue page. [Submit a bug report](https://github.com/benrugg/AI-Render/issues/new?assignees=&labels=&template=bug-report.yaml)
 
 ***
 
-## I'm getting blurred images
+### I'm getting blurred images
 
 Occasionally Stable Diffusion returns blurred images, for two reasons:
 
@@ -13,7 +13,7 @@ Occasionally Stable Diffusion returns blurred images, for two reasons:
 
 ***
 
-## AI Render keeps timing out
+### AI Render keeps timing out
 
 Here are ways to avoid a timeout:
 
@@ -27,13 +27,13 @@ Here are ways to avoid a timeout:
 
 ***
 
-## Can I use a local installation of Stable Diffusion?
+### Can I use a local installation of Stable Diffusion?
 
 Not yet, but this is in active development!
 
 ***
 
-## I'm getting the same image every time
+### I'm getting the same image every time
 
 1. Try decreasing `Image Similarity` under `Advanced Options` in the AI Render panel. Something in the range of 0.15-0.3 will give results that are pretty different from the initial image. Values around 0.6-0.7 will give results that are pretty close to the initial image.
 
@@ -41,12 +41,12 @@ Not yet, but this is in active development!
 
 ***
 
-## My image is too dark or too light
+### My image is too dark or too light
 
 The Color Management in Blender affects both the initial rendered image and the Stable Diffusion image. Change `Look` to `None` under `Color Management` in the `Render Properties` panel.
 
 ***
 
-## My images are just so stunning, I had a heart attack
+### My images are just so stunning, I had a heart attack
 
 Share them! Tweet at [@ai_render](https://twitter.com/AI_render) or tag [@airenderblender](https://www.instagram.com/airenderblender/) on Instagram. Use hashtags #airender #aiart #stablediffusion.
