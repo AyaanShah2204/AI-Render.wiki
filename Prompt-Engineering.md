@@ -1,0 +1,26 @@
+In AI image generation, the prompt text is the most important focus. Small additions or changes can make a big impact on the final image. For example, adding a single word like "photorealistic", "painting", or "anime" will completely change the result.
+
+Prompts modifiers or keywords are just regular descriptive words that you add to the subject of your prompt. There's nothing magic about the input, and there is a lot of room for creativity. 
+
+Getting good at writing prompts is a skill like any other. It's worth thinking of it this way, and devoting some time to learning this skill. The best AI art is coming from people who have dived deep on learning prompt engineering.
+
+### Here are a few categories of prompt modifiers to try:
+
+- **Descriptive terms** ("futuristic", "elegant", "mysterious", "bright")
+- **Artists** ("Picasso", "Thomas Kinkade", "Annie Leibovitz")
+- **Art Styles** ("brutalism", "impressionism", "bauhaus")
+- **Art Techniques** ("stipple", "watercolor", "cel-shaded")
+- **Colors** ("triadic colors", "blue and yellow", "contrasting")
+- **Art Communities** ("Artstation", "Deviantart", "Unsplash")
+
+### More resources:
+
+- [Awesome comparison of tons of keywords](https://imgur.com/a/SALxbQm)
+- [Many studies of different artists as modifiers](https://creator.nightcafe.studio/collection/KSbrO5Ey450hIZxHRp8D)
+- [Deeper explanation of prompt engineering](https://decentralizedcreator.com/write-good-prompts-for-ai-art-generators/)
+- [50 prompt ideas](https://mpost.io/top-50-text-to-image-prompts-for-ai-art-generators-midjourney-and-dall-e/)
+- [Detailed prompt guide and examples](https://strikingloo.github.io/stable-diffusion-vs-dalle-2)
+- [Prompt Builder](https://promptomania.com/dreamstudio-prompt-builder/)
+
+Also, I'd love to mention my personal favorite AI community, and the place I got started with Stable Diffusion. NightCafe is an AI generator and a mini social network for sharing your images and discovering other artists. It doesn't connect to Blender in any way, but it's very fun to use: https://nightcafe.studio/
+
