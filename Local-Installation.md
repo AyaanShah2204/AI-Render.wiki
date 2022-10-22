@@ -14,15 +14,31 @@ Please test this beta release of AI Render and submit an issue if it isn't worki
 
 ## Instructions
 
-1. [Get this version of AI Render](https://github.com/benrugg/AI-Render/files/9842829/AI-Render-v0-3-3.zip) (not publicly released yet). Install it and restart Blender
+1. **[Get this version of AI Render](https://github.com/benrugg/AI-Render/files/9842829/AI-Render-v0-3-3.zip)** (not publicly released yet). Install it and _restart Blender_.
 
-2. Install the [Automatic1111 Stable Diffusion Web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) at commit f49c08e
+2. If you **DON'T** have the Automatic1111 Stable Diffusion Web UI installed:
 
-3. Make sure Automatic1111 is running in a terminal (`./webui-user.bat` or `./run_webui_mac.sh`)
+    1. Install the [Automatic1111 Stable Diffusion Web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui). Follow all the installation instructions on their page, and make sure you can see it successfully running in a web browser. (You can then close the web browser).
+    2. In the Automatic1111 terminal window, quit the web server and keep the terminal window open.
 
-4. In the add-on preferences for AI Render, enable Local Stable Diffusion
+3. If you **DO** already have the Automatic1111 Stable Diffusion Web UI installed:
 
-When you render, you should see the progress in the Automatic1111 terminal, and the output image should be pulled in to Blender when it's done!
+    1. Open a terminal window and cd to the web ui directory.
+    2. Make sure the web ui is not running.
+
+4. In the terminal window, in the Automatic1111 directory, run these commands:
+
+    1. `git pull`
+    2. `git checkout f49c08e`
+    3. If these don't run successfully, you'll need to do a fresh reinstall Automatic1111. (Copy the 4gb model weights file out first, so you don't have to download it again)
+
+5. Start the Automatic1111 Web UI (`./webui-user.bat` or `./run_webui_mac.sh`).
+
+6. In Blender, in the add-on preferences for AI Render, enable Local Stable Diffusion. Make sure the settings match what you saw in Automatic1111.
+
+You're ready to go! 
+
+When you render, you should see the progress in the Automatic1111 terminal, and the output image should be pulled in to Blender when it's done.
 
 ## Contributing
 
