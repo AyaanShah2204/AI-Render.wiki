@@ -14,7 +14,7 @@ Please test this beta release of AI Render and submit an issue if it isn't worki
 
 ## Instructions
 
-1. **[Get this version of AI Render](https://github.com/benrugg/AI-Render/files/9842829/AI-Render-v0-3-3.zip)** (not publicly released yet). Install it and _restart Blender_.
+1. **[Get this version of AI Render](https://github.com/benrugg/AI-Render/files/9846665/AI-Render-v0-3-4.zip)** (not publicly released yet). Install it and _restart Blender_.
 
 2. If you **DON'T** have the Automatic1111 Stable Diffusion Web UI installed:
 
