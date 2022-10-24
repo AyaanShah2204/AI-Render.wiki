@@ -72,4 +72,8 @@ When you render, you should see the progress in the Automatic1111 terminal, and 
 
 - If you see this error: `It looks like the Automatic1111 server is running, but it's not in API mode`, make sure to carefully follow steps 5 and 6 above. (As of the writing of these instructions, the Web UI doesn't start its API by default).
 
+- Images come back all black: Something in Stable Diffusion isn't set up correctly. If you see the same results in the Web UI, then for sure it's something about your installation, and not an issue with AI Render. You'll need to search for help, unfortunately.
+
+- Image generation is really slow or images come back garbled/noisy: Decrease your image size. Definitely don't do 1024x1024 if you are experiencing issues. Try 512x512 and then use an AI upscaler like https://www.upscale.media/.
+
 If you are still having issues, please submit a [bug report](https://github.com/benrugg/AI-Render/issues/new?assignees=&labels=&template=bug-report.yaml). If have suggestions on how to improve these instructions, please submit a [feature request](https://github.com/benrugg/AI-Render/issues/new?assignees=&labels=&template=feature-request.yaml).
