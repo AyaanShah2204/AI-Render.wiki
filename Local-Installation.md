@@ -76,4 +76,6 @@ When you render, you should see the progress in the Automatic1111 terminal, and 
 
 - Image generation is really slow or images come back garbled/noisy: Decrease your image size. Definitely don't do 1024x1024 if you are experiencing issues. Try 512x512 and then use an AI upscaler like https://www.upscale.media/.
 
+***
+
 If you are still having issues, please submit a [bug report](https://github.com/benrugg/AI-Render/issues/new?assignees=&labels=&template=bug-report.yaml). If have suggestions on how to improve these instructions, please submit a [feature request](https://github.com/benrugg/AI-Render/issues/new?assignees=&labels=&template=feature-request.yaml).
