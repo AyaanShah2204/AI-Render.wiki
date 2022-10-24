@@ -59,7 +59,7 @@ When you render, you should see the progress in the Automatic1111 terminal, and 
 
 ## Troubleshooting
 
-- For issues when installing Automatic1111's Stable Diffusion Web UI, please [see their wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki) or other [installation tutorials].(https://www.reddit.com/r/StableDiffusion/comments/xle3uw/stable_diffusion_automatic1111_full_installation/)
+- For issues when installing Automatic1111's Stable Diffusion Web UI, please [see their wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki) or other [installation tutorials](https://www.reddit.com/r/StableDiffusion/comments/xle3uw/stable_diffusion_automatic1111_full_installation/).
 
 - If the Web UI installed successfully, when it's running, you should be able to see it at http://127.0.0.1:7860/. If you can't see it, it's not installed correctly.
 
