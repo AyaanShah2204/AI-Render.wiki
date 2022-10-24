@@ -32,7 +32,7 @@ Please test this beta release of AI Render and submit an issue if it isn't worki
     2. `git checkout f49c08e`
     3. If these don't run successfully, you'll need to do a fresh reinstall Automatic1111. (Copy the 4gb model weights file out first, so you don't have to download it again)
 
-5. Start the Automatic1111 Web UI (`./webui-user.bat` or `./run_webui_mac.sh`).
+5. Start the Automatic1111 Web UI (`.\webui-user.bat` or `./run_webui_mac.sh`).
 
 6. In Blender, in the add-on preferences for AI Render, enable Local Stable Diffusion. Make sure the settings match what you saw in Automatic1111.
 
