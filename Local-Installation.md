@@ -55,8 +55,21 @@ _Setting up Stable Diffusion locally is for advanced users. There are a number o
 
 You're ready to go! 
 
-When you render, you should see the progress in the Automatic1111 terminal, and the output image should be pulled in to Blender when it's done.
+When you render, you should see the progress in the Automatic1111 terminal, and the output image should be pulled into Blender when it's done.
 
-## Contributing
+## Troubleshooting
 
-The way I integrated Automatic1111 is pretty brittle. As far as I can tell, they don't have an actual API yet for img2img. If anyone knows otherwise, please tell me! And if you have the python/Blender skills to help me get all the API calls running asynchronously, I would LOVE that help, too.
+- For issues when installing Automatic1111's Stable Diffusion Web UI, please [see their wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki) or other [installation tutorials](https://www.reddit.com/r/StableDiffusion/comments/xle3uw/stable_diffusion_automatic1111_full_installation/)
+
+- If the Web UI installed successfully, when it's running, you should be able to see it at http://127.0.0.1:7860/. If you can't see it, it's not installed correctly.
+
+- If you don't see the preferences in the add-on preferences screenshot above, **make sure to restart Blender** after installing the latest AI Render release.
+
+- If you see this error: `Received an unexpected response from the Automatic1111 Stable Diffusion server`, your version of the Web UI is either too old or too new. Run these commands in the terminal (in the web ui directory), and make sure they are successful:
+
+    1. `git pull`
+    2. `git checkout df0a1f8`
+
+- If you see this error: `It looks like the Automatic1111 server is running, but it's not in API mode`, make sure to carefully follow steps 5 and 6 above. (As of the writing of these instructions, the Web UI doesn't start its API by default).
+
+If you are still having issues, please submit a [bug report](https://github.com/benrugg/AI-Render/issues/new?assignees=&labels=&template=bug-report.yaml). If have suggestions on how to improve these instructions, please submit a [feature request](https://github.com/benrugg/AI-Render/issues/new?assignees=&labels=&template=feature-request.yaml)
