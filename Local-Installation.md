@@ -4,17 +4,15 @@
 
 "**Local Installation**" means that you are running Stable Diffusion on your own machine, instead of using a 3rd party service like DreamStudio. Running locally gives you the ability to create unlimited images for free, but it also requires some advanced setup and a good gpu.
 
-Currently, AI Render only integrates with `Automatic1111's Stable Diffusion Web UI`. And their code is changing almost daily, so there's a good chance you will need to update it or install it fresh, if you already have it on your machine.
+Currently, AI Render only integrates with `Automatic1111's Stable Diffusion Web UI`. And their code is changing almost daily, so you will need to update it to the latest version.
 
 ## Disclaimer
 
-**This page will soon have more detailed instructions...** At the moment, this is meant for users who know their way around `git`, etc. 
-
-Please test this beta release of AI Render and submit an issue if it isn't working. Or consider [contributing](https://github.com/benrugg/AI-Render/blob/main/CONTRIBUTING.md) to improve the Automatic1111 integration or add other local Stable Diffusion installations.
+_Setting up Stable Diffusion locally is for advanced users. There are a number of steps, and you may have to do some serious troubleshooting! You will also need to know your way around a Terminal, or be willing to do a lot of googling._
 
 ## Instructions
 
-1. **[Get this version of AI Render](https://github.com/benrugg/AI-Render/files/9846665/AI-Render-v0-3-4.zip)** (not publicly released yet). Install it and _restart Blender_.
+1. **[Get this version of AI Render](https://github.com/benrugg/AI-Render/files/9855211/AI-Render-v0-4-0.zip)** (not publicly released yet). **Install it and _restart Blender_.**
 
 2. If you **DON'T** have the Automatic1111 Stable Diffusion Web UI installed:
 
@@ -23,18 +21,37 @@ Please test this beta release of AI Render and submit an issue if it isn't worki
 
 3. If you **DO** already have the Automatic1111 Stable Diffusion Web UI installed:
 
-    1. Open a terminal window and cd to the web ui directory.
+    1. Open a terminal window and `cd` to the web ui directory (wherever you previously installed it).
     2. Make sure the web ui is not running.
 
-4. In the terminal window, in the Automatic1111 directory, run these commands:
+4. In the terminal window, in the Automatic1111 directory, run this command to make sure you've got the latest version: `git pull`
 
-    1. `git pull`
-    2. `git checkout f49c08e`
-    3. If these don't run successfully, you'll need to do a fresh reinstall Automatic1111. (Copy the 4gb model weights file out first, so you don't have to download it again)
+   _Note:_ If this doesn't run successfully, you'll need to do a fresh reinstall Automatic1111. (Copy the 4gb model weights file out first, so you don't have to download it again)
 
-5. Start the Automatic1111 Web UI (`.\webui-user.bat` or `./run_webui_mac.sh`).
+5. In the terminal window, update the Automatic1111 config so it starts its API:
 
-6. In Blender, in the add-on preferences for AI Render, enable Local Stable Diffusion. Make sure the settings match what you saw in Automatic1111.
+    - **On Windows:**
+        1. Run `notepad.exe .\webui.bat`
+        2. In Notepad, change `set COMMANDLINE_ARGS=` to `set COMMANDLINE_ARGS=--api` ![webui-user screenshot](https://user-images.githubusercontent.com/1221274/197630848-7fbc7552-e2aa-4be6-8d02-e83477d23839.png)
+        3. Save the file and close Notepad
+
+    - **On Mac:**
+        1. Run `vi run_webui_mac.sh`
+        2. Find the line that starts with `python webui.py` and add ` --api` right after it. (In vim (the text editor), type `a` to enter edit mode. Then add ` --api` to the right place) <img width="1074" alt="run_webui_mac screenshot" src="https://user-images.githubusercontent.com/1221274/197630998-8b7cedd5-b010-4c38-ac53-8540e45c02c5.png">
+        3. Save the file by hitting the `ESC` key, then typing `ZZ` (holding `Shift`)
+
+    - **On Linux:**
+        1. Run `vi webui-user.sh`
+        2. Change `export COMMANDLINE_ARGS=""` to `export COMMANDLINE_ARGS="--api"` (In vim (the text editor), type `a` to enter edit mode. Then add ` --api` to the right place) <img width="1074" alt="webui-user screenshot" src="https://user-images.githubusercontent.com/1221274/197631753-6cefd5c6-767c-4562-a8ac-38ec84dd7c63.png">
+        3. Save the file by hitting the `ESC` key, then typing `ZZ` (holding `Shift`)
+
+6. Start the Automatic1111 server, using the user script you just edited:
+
+    - **On Windows:** Run `.\webui-user.bat`
+    - **On Mac:** Run `./run_webui_mac.sh`
+    - **On Linux:** Run `./webui-user.sh`
+
+7. In Blender, in the add-on preferences for AI Render, enable Local Stable Diffusion. Make sure the settings match what you saw in Automatic1111. <img width="727" alt="AI-Render Preferences" src="https://user-images.githubusercontent.com/1221274/197632937-44c9bfa0-8e2f-4a03-b5c5-903e5a744bbd.png">
 
 You're ready to go! 
 
