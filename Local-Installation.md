@@ -31,7 +31,7 @@ _Setting up Stable Diffusion locally is for advanced users. There are a number o
 5. In the terminal window, update the Automatic1111 config so it starts its API:
 
     - **On Windows:**
-        1. Run `notepad.exe .\webui.bat`
+        1. Run `notepad.exe .\webui-user.bat`
         2. In Notepad, change `set COMMANDLINE_ARGS=` to `set COMMANDLINE_ARGS=--api` ![webui-user screenshot](https://user-images.githubusercontent.com/1221274/197630848-7fbc7552-e2aa-4be6-8d02-e83477d23839.png)
         3. Save the file and close Notepad
 
