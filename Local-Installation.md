@@ -12,7 +12,7 @@ _Setting up Stable Diffusion locally is for advanced users. There are a number o
 
 ## Instructions
 
-1. **[Get this version of AI Render](https://github.com/benrugg/AI-Render/files/9855567/AI-Render-v0-4-0.zip)** (not publicly released yet). **Install it and _restart Blender_.**
+1. Get the latest version of AI Render (on [Blender Market](https://blendermarket.com/products/ai-render), [Gumroad](https://airender.gumroad.com/l/ai-render) or the [releases page](https://github.com/benrugg/AI-Render/releases)). **Install it and _restart Blender_.**
 
 2. If you **DON'T** have the Automatic1111 Stable Diffusion Web UI installed:
 
