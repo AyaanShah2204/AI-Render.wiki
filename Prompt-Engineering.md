@@ -21,6 +21,7 @@ Getting good at writing prompts is a skill like any other. It's worth thinking o
 - [50 prompt ideas](https://mpost.io/top-50-text-to-image-prompts-for-ai-art-generators-midjourney-and-dall-e/)
 - [Detailed prompt guide and examples](https://strikingloo.github.io/stable-diffusion-vs-dalle-2)
 - [Prompt Builder](https://promptomania.com/dreamstudio-prompt-builder/)
+- [Huge library of artist styles](https://proximacentaurib.notion.site/e28a4f8d97724f14a784a538b8589e7d?v=ab624266c6a44413b42a6c57a41d828c)
 
 Also, I'd love to mention my personal favorite AI community, and the place I got started with Stable Diffusion. NightCafe is an AI generator and a mini social network for sharing your images and discovering other artists. It doesn't connect to Blender in any way, but it's very fun to use: https://nightcafe.studio/
 
