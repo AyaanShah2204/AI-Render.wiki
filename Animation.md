@@ -12,11 +12,11 @@ It's important to note that **AI Render has its own `Render Animation` button, w
 
 2. In the AI Render panel, twirl down `Animation`, and then **set a path for your image frames**
 
-3. _Optionally:_ **Animate your scene in Blender** like you normally would (animating objects, poses, camera moves, etc)
+3. **Set your start frame, end frame and step** in Blender like normal (under `Output Properties` > `Frame Range`)
 
-4. _Optionally:_ **Animate AI Render settings** (all settings are animatable, including prompt text; see below for more info)
+4. _Optionally:_ **Animate your scene in Blender** like you normally would (animating objects, poses, camera moves, etc)
 
-5. **Set your start frame, end frame and step** in Blender like normal (under `Output Properties` > `Frame Range`)
+5. _Optionally:_ **Animate AI Render settings** (all settings are animatable, including prompt text; see below for more info)
 
 6. **Click `Render Animation` in the AI Render panel** (**Important:** You must use AI Render's button, not Blender's standard animation rendering)
 
