@@ -22,6 +22,8 @@ It's important to note that **AI Render has its own `Render Animation` button, w
 
 Your frames will be rendered one by one in Blender and then sent to Stable Diffusion. Rendered images will be created in the path you set.
 
+## Converting image sequence to video file
+
 When animation rendering is done, you will have a sequence of still frames. To create a video file, use Blender's Video Sequencer like you normally would for converting an image sequence to a movie. 
 
 If you haven't done video editing in Blender before, see [Blender's manual](https://docs.blender.org/manual/en/latest/render/output/animation.html#frame-sequence-workflow), starting on Step 8, or follow a [YouTube tutorial](https://www.youtube.com/watch?v=85zfrizPR1w).
