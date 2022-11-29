@@ -44,6 +44,30 @@ Use this text field to enter frame numbers and corresponding prompts. The frame 
 ...it would use the prompt "A cactus in a blue sand desert on Mars" for frames 1-19, and then the prompt "A man on the horizon of a pale blue salt dune" for frames 20-52, and so on.
 
 
+# Negative Prompts
+
+When using animated prompts, you can also animate negative prompts. You can use the same start frames as the positive prompts, use a single negative prompt on frame 1 (which will be applied to all frames), or mix and match start frames to batch test different combinations.
+
+As an example:
+
+```
+1: Elven forest
+3: Elven warrior
+
+Negative:
+1: 
+2: moss, fog
+3: ugly, bad anatomy
+4: 
+```
+
+This text would produce four different combinations:
+1. "Elven forest" (no negative prompt)
+2. "Elven forest" (negative: "moss, fog")
+3. "Elven warrior" (negative: "ugly, bad anatomy")
+4. "Elven warrior" (no negative prompt)
+
+
 # Animation Tips
 
 - Animations will be most stable when setting "image similarity" to 0.7 - 0.8. However, this won't modify your image much. So it's a balancing act between how much you want Stable Diffusion to do for you, and how smooth you want the animation to be. Even in the best cases, there isn't currently a way to get fully smooth animation.
