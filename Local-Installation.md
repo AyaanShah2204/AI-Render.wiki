@@ -63,14 +63,7 @@ When you render, you should see the progress in the Automatic1111 terminal, and 
 
 - If the Web UI installed successfully, when it's running, you should be able to see it at http://127.0.0.1:7860/. If you can't see it, it's not installed correctly, or it's not running.
 
-- If you don't see the preferences in the add-on preferences screenshot above, **make sure to restart Blender** after installing the latest AI Render release.
-
-- If you see this error: `Received an unexpected response from the Automatic1111 Stable Diffusion server`, your version of the Web UI is either too old or too new. Run these commands in the terminal (in the web ui directory), and make sure they are successful:
-
-    1. `git pull`
-    2. `git checkout df0a1f8`
-
-- If you see this error: `It looks like the Automatic1111 server is running, but it's not in API mode`, make sure to **carefully follow steps 5 and 6 above**. (As of the writing of these instructions, the Web UI doesn't start its API by default).
+- If you see this error: `It looks like the Automatic1111 server is running, but it's not in API mode`, make sure to **carefully follow steps 5 and 6 above** and make sure you are running the command with `-user` as part of the filename (ie. `.\webui-user.bat` rather than `.\webui.bat`). (As of the writing of these instructions, the Web UI doesn't start its API by default).
 
 - Images come back all black: Something in Stable Diffusion isn't set up correctly. If you see the same results in the Web UI, then for sure it's something about your installation, and not an issue with AI Render. You'll need to search for help, unfortunately.
 
