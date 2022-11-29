@@ -67,6 +67,8 @@ This text would produce four different combinations:
 3. "Elven warrior" (negative: "ugly, bad anatomy")
 4. "Elven warrior" (no negative prompt)
 
+See the other wiki page for [more info about negative prompts](https://github.com/benrugg/AI-Render/wiki/Prompt-Engineering#negative-prompts).
+
 
 # Animation Tips
 
