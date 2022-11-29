@@ -19,11 +19,9 @@ Here are ways to avoid a timeout:
 
 1. **Decrease your image size**. This is the most important thing you can do. Larger image sizes take exponentially longer. You can use an AI upscaler like https://www.upscale.media/ to upscale your final image.
 
-2. Decrease `Steps` under `Advanced Options` in the AI Render panel.
+2. Use DreamStudio as your Stable Diffusion backend. DreamStudio is much faster than Stable Horde, and faster than Automatic1111 on most people's machines. Change the backend in the AI Render add-on preferences.
 
-3. Decrease `Prompt Strength` under `Advanced Options` in the AI Render panel.
-
-4. Try again later 😢. Sometimes when a lot of people are using AI Render at the same time, it seems to increase the potential for timeouts.
+3. Try again later 😢. Sometimes a lot of people are using DreamStudio at the same time, and it increases the potential for timeouts.
 
 ***
 
