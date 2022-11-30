@@ -21,6 +21,12 @@ You can use a negative prompt to remove certain elements, styles or colors from 
 
 For Stable Diffusion 2.0, adding "ugly, boring, bad art" as negative descriptors can have a big impact. See this [negative prompt analysis](https://minimaxir.com/2022/11/stable-diffusion-negative-prompt/) as an example. 
 
+### Stable Diffusion 2.0:
+
+Stable Diffusion 2.0 was trained differently from the previous models. This results in a new way that prompts need to be written. Two key changes are 1) artist names and art styles don't produce quality results anymore 2) negative prompts are extremely important.
+
+See this [article about negative prompts](https://minimaxir.com/2022/11/stable-diffusion-negative-prompt/) and this [video about negative prompts](https://www.youtube.com/watch?v=wx1a9qgT5lo) as a starting point. 
+
 ### More resources:
 
 - [Awesome comparison of tons of keywords](https://imgur.com/a/SALxbQm)
