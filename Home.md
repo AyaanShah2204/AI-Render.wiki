@@ -1,4 +1,4 @@
-## [Help with Prompts](Prompt-Engineering)
+## [Help with Prompts](/wiki/Prompt-Engineering)
 
 ## [Frequently Asked Questions](FAQ)
 
