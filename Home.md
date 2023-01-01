@@ -1,6 +1,6 @@
-## [Help with Prompts](/wiki/Prompt-Engineering)
+## [Help with Prompts](wiki/Prompt-Engineering)
 
-## [Frequently Asked Questions](FAQ)
+## [Frequently Asked Questions](wiki/FAQ)
 
 ## Tutorial walkthrough:
 
