@@ -42,8 +42,8 @@ _Setting up Stable Diffusion locally is for advanced users. There are a number o
 
 6. Start the Automatic1111 server:
 
-    - **On Windows:** Run `.\webui-user.bat` <-- the file you edited
-    - **On Mac or Linux:** Run `./webui.sh` <-- NOT the file you edited
+    - **On Windows:** Run `.\webui-user.bat` ← the file you edited
+    - **On Mac or Linux:** Run `./webui.sh` ← NOT the file you edited
 
 7. In Blender, in the add-on preferences for AI Render, enable Local Stable Diffusion. Make sure the settings match what you saw in Automatic1111. <img width="727" alt="AI-Render Preferences" src="https://user-images.githubusercontent.com/1221274/197632937-44c9bfa0-8e2f-4a03-b5c5-903e5a744bbd.png">
 
