@@ -37,7 +37,7 @@ _Setting up Stable Diffusion locally is for advanced users. There are a number o
 
     - **On Mac or Linux:**
         1. Run `vi webui-user.sh`
-        2. Change `export COMMANDLINE_ARGS=""` to `export COMMANDLINE_ARGS="--api"` (In vim (the text editor), type `a` to enter edit mode. Then add ` --api` to the right place) <img width="1074" alt="webui-user screenshot" src="https://user-images.githubusercontent.com/1221274/197631753-6cefd5c6-767c-4562-a8ac-38ec84dd7c63.png">
+        2. Change `#export COMMANDLINE_ARGS=""` to `export COMMANDLINE_ARGS="--api"` (In vim (the text editor), type `a` to enter edit mode. Then add ` --api` to the right place and make sure to delete the pound sign) <img width="1074" alt="webui-user screenshot" src="https://user-images.githubusercontent.com/1221274/197631753-6cefd5c6-767c-4562-a8ac-38ec84dd7c63.png">
         3. Save the file by hitting the `ESC` key, then typing `ZZ` (holding `Shift`)
 
 6. Start the Automatic1111 server:
@@ -57,7 +57,7 @@ When you render, you should see the progress in the Automatic1111 terminal, and 
 
 - If the Web UI installed successfully, when it's running, you should be able to see it at http://127.0.0.1:7860/. If you can't see it, it's not installed correctly, or it's not running.
 
-- If you see this error: `It looks like the Automatic1111 server is running, but it's not in API mode`, make sure to **carefully follow steps 5 and 6 above** and make sure you are running the command with `-user` as part of the filename (ie. `.\webui-user.bat` rather than `.\webui.bat`).
+- If you see this error: `It looks like the Automatic1111 server is running, but it's not in API mode`, make sure to **carefully follow steps 5 and 6 above** and make sure you are running the command with `-user` as part of the filename (ie. `.\webui-user.bat` rather than `.\webui.bat`). If you are on a Mac or Linux, make sure you removed the pound sign at the beginning of the line.
 
 - Images come back all black: Something in Stable Diffusion isn't set up correctly. If you see the same results in the Web UI, then for sure it's something about your installation, and not an issue with AI Render. You'll need to search for help, unfortunately.
 
