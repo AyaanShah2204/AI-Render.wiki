@@ -6,6 +6,12 @@ At the time of writing (March 2023), it is the best way to create stable animati
 
 AI Render integrates Blender with ControlNet (through Automatic1111's API), allowing an easy and quick way to transform your scenes, sketches or videos.
 
+# AI Render ControlNet Beta
+
+Get the beta AI Render release here: [AI-Render-v0-7-0.zip](https://github.com/benrugg/AI-Render/files/11091526/AI-Render-v0-7-0.zip)
+
+Install it like normal in Blender.
+
 # ControlNet Installation
 
 **Prerequisite**: You must have [Automatic1111 already installed](Local-Installation).
