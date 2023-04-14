@@ -13,6 +13,20 @@ Occasionally Stable Diffusion returns blurred images, for two reasons:
 
 ***
 
+### ⚠️ Can I use a local installation of Stable Diffusion?
+
+Yes! You can use Automatic1111 locally. See the [local installation instructions](https://github.com/benrugg/AI-Render/wiki/Local-Installation) for more details.
+
+***
+
+### ⚠️ I'm getting the same image every time
+
+1. Try decreasing `Image Similarity` under `Advanced Options` in the AI Render panel. Something in the range of 0.15-0.3 will give results that are pretty different from the initial image. Values around 0.6-0.7 will give results that are pretty close to the initial image.
+
+2. Use a new (or random) `Seed` under `Advanced Options` in the AI Render panel. The seed is the starting point for the AI generation, and changing it by even 1 gives a completely new start.
+
+***
+
 ### ⚠️ AI Render keeps timing out
 
 Here are ways to avoid a timeout:
@@ -22,20 +36,6 @@ Here are ways to avoid a timeout:
 2. Use DreamStudio as your Stable Diffusion backend. DreamStudio is much faster than Stable Horde, and faster than Automatic1111 on most people's machines. Change the backend in the AI Render add-on preferences.
 
 3. Try again later 😢. Sometimes a lot of people are using DreamStudio at the same time, and it increases the potential for timeouts.
-
-***
-
-### ⚠️ Can I use a local installation of Stable Diffusion?
-
-Not yet, but this is in active development!
-
-***
-
-### ⚠️ I'm getting the same image every time
-
-1. Try decreasing `Image Similarity` under `Advanced Options` in the AI Render panel. Something in the range of 0.15-0.3 will give results that are pretty different from the initial image. Values around 0.6-0.7 will give results that are pretty close to the initial image.
-
-2. Use a new (or random) `Seed` under `Advanced Options` in the AI Render panel. The seed is the starting point for the AI generation, and changing it by even 1 gives a completely new start.
 
 ***
 
