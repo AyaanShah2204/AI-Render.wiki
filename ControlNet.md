@@ -8,7 +8,7 @@ AI Render integrates Blender with ControlNet (through Automatic1111's API), allo
 
 # AI Render ControlNet Beta
 
-Get the beta AI Render release here: [AI-Render-v0-7-4.zip](https://github.com/benrugg/AI-Render/files/11226309/AI-Render-v0-7-4.zip)
+Get the beta AI Render release here: [AI-Render-v0-7-5.zip](https://github.com/benrugg/AI-Render/files/11227637/AI-Render-v0-7-5.zip)
 
 Install it like normal in Blender.
 
