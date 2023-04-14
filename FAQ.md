@@ -15,7 +15,7 @@ Occasionally Stable Diffusion returns blurred images, for two reasons:
 
 ### ⚠️ Can I use a local installation of Stable Diffusion?
 
-Yes! You can use Automatic1111 locally. See the [local installation instructions](https://github.com/benrugg/AI-Render/wiki/Local-Installation) for more details.
+Yes! You can use **Automatic1111** locally. See the [local installation instructions](https://github.com/benrugg/AI-Render/wiki/Local-Installation) for more details.
 
 ***
 
