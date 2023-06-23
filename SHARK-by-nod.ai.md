@@ -3,7 +3,7 @@
 nod.ai SHARK is a High Performance Machine Learning Distribution that can run locally on your machine. Simply download the latest release from the [SHARK GitHub](https://github.com/nod-ai/SHARK/releases)
 
 ### For Windows
-
+ou a
 1. Download the `.exe` file
 2. Run `python shark_sd_<date>_<version>.exe --api --server_port=8080`
 3. This should run the application on localhost port 8080.
@@ -16,3 +16,6 @@ For more detailed installation notes check out the [SHARK GitHub](https://github
 
 ## Troubleshooting
 
+- Ensure that you followed the steps to set up SHARK correctly: [Installation Steps](https://github.com/AyaanShah2204/AI-Render/wiki/SHARK-by-nod.ai#running-shark-locally)
+- Make sure you are running a stable release of SHARK: [SHARK Releases](https://github.com/nod-ai/SHARK/releases)
+- For additional guidance, please refer to the [SHARK GitHub](https://github.com/nod-ai/SHARK) or join our [Discord!](https://discord.gg/RUqY2h2s9u)
