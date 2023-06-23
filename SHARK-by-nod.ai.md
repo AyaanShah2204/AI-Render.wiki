@@ -18,5 +18,5 @@ For more detailed installation notes check out the [SHARK GitHub](https://github
 
 - Ensure that you followed the steps to set up SHARK correctly: [Installation Steps](https://github.com/AyaanShah2204/AI-Render/wiki/SHARK-by-nod.ai#running-shark-locally)
 - Make sure you are running a stable release of SHARK: [SHARK Releases](https://github.com/nod-ai/SHARK/releases)
-- At the time of writing *SHARK's Upscaler API is down.* Try running with auto-upscaling turned off in the Upscale settings
+- At the time of writing **SHARK's Upscaler API is down.** Try running with auto-upscaling turned off in the Upscale settings
 - For additional guidance, please refer to the [SHARK GitHub](https://github.com/nod-ai/SHARK) or join our [Discord!](https://discord.gg/RUqY2h2s9u)
