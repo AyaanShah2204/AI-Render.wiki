@@ -13,3 +13,6 @@ nod.ai SHARK is a High Performance Machine Learning Distribution that can run lo
    - Change the Local Web Server URL to use the correct port number
 
 For more detailed installation notes check out the [SHARK GitHub](https://github.com/nod-ai/SHARK).
+
+## Troubleshooting
+
